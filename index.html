@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do WEB</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <h1>To-Do List</h1>
+    <input type="text" id="task-input" placeholder="Add To-Do">
+    <button id="addBtn">Add</button>
+    <button id="deleteAllBtn">Delete All</button>
+    <div id="errorMsg"></div>
+    <ul id="taskList"></ul>
+
+    
+    <div id="editModal">
+        <div class="modal-content">
+            <h2>Edit Task</h2>
+            <input type="text" id="editInput">
+            <div class="modal-actions">
+                <button id="saveEditBtn">Save</button>
+                <button id="cancelEditBtn">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+<script src="app.js"></script>
+</html>
